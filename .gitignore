@@ -1,0 +1,6 @@
+# Raw working material: screenshots and scratch notes taken while solving.
+# These stay local only. Published writeups are the polished version in each
+# day/room folder, never this folder.
+**/screen-shots,notes-gitignored/
+**/*-raw/
+**/raw-notes/
